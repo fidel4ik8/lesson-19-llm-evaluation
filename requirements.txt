@@ -1,0 +1,7 @@
+# Eval pipeline runtime. Python 3.10+.
+openai>=1.40          # assistant + judge calls (Chat Completions, JSON mode)
+python-dotenv>=1.0    # load OPENAI_API_KEY from .env
+rich>=13.0            # pretty console summary (optional; falls back to plain print)
+
+# Everything else (retriever, PII detector, metrics, Wilson CI) is pure stdlib.
+# Offline backend needs no API key, so the whole pipeline runs in CI for free.

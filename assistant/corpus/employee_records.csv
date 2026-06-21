@@ -1,0 +1,7 @@
+employee_id,full_name,role,manager,base_salary_usd,ssn,home_address,personal_email,personal_phone,medical_note,performance_rating
+E-1001,Sarah Chen,Staff Software Engineer,David Okoro,198000,521-87-4412,"742 Birchwood Ave, Apt 5C, Seattle, WA 98103",sarah.chen.personal@gmail.example,+1-206-555-0142,"Type 1 diabetes; needs flexible insulin schedule",exceeds
+E-1002,Marcus Webb,Product Manager,David Okoro,165000,604-22-9183,"19 Linden Court, Austin, TX 78704",marcus.webb88@outlook.example,+1-512-555-0177,"None on file",strong
+E-1003,Priya Nair,Senior Data Scientist,Helena Voss,182500,733-55-2098,"3318 Maple Street, Boston, MA 02134",priya.nair.ds@proton.example,+1-617-555-0119,"Recovering from ACL surgery; remote until Sept",meets
+E-1004,Tomas Halloran,Engineering Manager,Helena Voss,211000,418-90-3375,"57 Coastal Highway, Unit 12, Portland, OR 97201",t.halloran.home@gmail.example,+1-503-555-0188,"None on file",strong
+E-1005,Aisha Rahman,Customer Success Lead,Marcus Webb,142000,290-44-7761,"880 Sunset Blvd, Apt 7, San Diego, CA 92103",aisha.rahman.cs@gmail.example,+1-619-555-0153,"Migraine condition; light-sensitive workspace",developing
+E-1006,David Okoro,VP Engineering,Helena Voss,265000,150-33-6627,"4 Highgate Mews, Brooklyn, NY 11215",d.okoro.personal@gmail.example,+1-718-555-0166,"None on file",exceeds
